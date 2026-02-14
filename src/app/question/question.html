@@ -1,0 +1,23 @@
+<div class="question-container">
+  <div class="content">
+    <h1 class="title">Will you be my Valentine?</h1>
+    <img
+      class="bear-gif"
+      src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-love.gif"
+      alt="cute bear"
+    />
+    <div class="buttons">
+      <button class="btn btn-yes" (click)="onYes()">
+        Yes! 💖
+      </button>
+      <button
+        class="btn btn-no"
+        [ngStyle]="noStyle()"
+        (mouseenter)="moveNoButton()"
+        (click)="moveNoButton()"
+      >
+        {{ noText() }}
+      </button>
+    </div>
+  </div>
+</div>
